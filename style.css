@@ -1,0 +1,150 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #0f0f0f;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.wrapper {
+  padding: 1rem;
+}
+
+.calculator {
+  background: #1a1a1a;
+  border-radius: 24px;
+  padding: 24px;
+  width: 320px;
+  border: 1px solid #2a2a2a;
+  box-shadow: 0 32px 64px rgba(0, 0, 0, 0.6);
+}
+
+/* Display */
+.display {
+  background: #111;
+  border-radius: 14px;
+  padding: 20px 18px 14px;
+  margin-bottom: 20px;
+  min-height: 96px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-end;
+  border: 1px solid #222;
+}
+
+.expression {
+  font-family: 'DM Mono', monospace;
+  font-size: 13px;
+  color: #555;
+  min-height: 18px;
+  margin-bottom: 6px;
+  word-break: break-all;
+  text-align: right;
+}
+
+.result {
+  font-family: 'DM Mono', monospace;
+  font-size: 38px;
+  font-weight: 500;
+  color: #f0f0f0;
+  line-height: 1;
+  word-break: break-all;
+  text-align: right;
+  transition: font-size 0.15s ease;
+}
+
+/* Buttons grid */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.btn {
+  background: #242424;
+  border: none;
+  border-radius: 12px;
+  color: #e0e0e0;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+  height: 62px;
+  cursor: pointer;
+  transition: background 0.1s ease, transform 0.08s ease;
+  border: 1px solid #2e2e2e;
+}
+
+.btn:hover {
+  background: #2e2e2e;
+}
+
+.btn:active {
+  background: #383838;
+  transform: scale(0.95);
+}
+
+.btn.span-two {
+  grid-column: span 2;
+}
+
+/* Clear / Delete buttons */
+.btn-clear {
+  background: #2a1f1f;
+  color: #e05c5c;
+  border-color: #3a2020;
+}
+
+.btn-clear:hover {
+  background: #351f1f;
+}
+
+.btn-clear:active {
+  background: #3d2020;
+}
+
+/* Operator buttons */
+.btn-operator {
+  background: #1e2430;
+  color: #6aabf7;
+  border-color: #253040;
+}
+
+.btn-operator:hover {
+  background: #253040;
+}
+
+.btn-operator:active {
+  background: #2d3a50;
+}
+
+/* Equals button */
+.btn-equals {
+  background: #2563eb;
+  color: #fff;
+  border-color: #3070f0;
+  font-size: 22px;
+}
+
+.btn-equals:hover {
+  background: #3070f0;
+}
+
+.btn-equals:active {
+  background: #1d55d0;
+  transform: scale(0.95);
+}
+
+/* Responsive shrink for long numbers */
+.result.small {
+  font-size: 26px;
+}
